@@ -1,0 +1,30 @@
+{
+ "id": "ja-zh",
+ "learning": "ja",
+ "native": "zh",
+ "version": 2,
+ "name": {
+  "zh": "日语（中文释义）",
+  "en": "Japanese"
+ },
+ "speech": "ja-JP",
+ "translate": {
+  "source": "ja",
+  "target": "zh-Hans"
+ },
+ "morph": "none",
+ "files": [
+  {
+   "path": "dict.json",
+   "kind": "dict",
+   "bytes": 330679,
+   "sha256": "eab2212192249b8c5cb155966097710be158e8211dfb16a1d94b59435adc7899"
+  },
+  {
+   "path": "articles-1.json",
+   "kind": "articles",
+   "bytes": 2324497,
+   "sha256": "15f835871d0e4cd88c10189f867e329f827e1ae862cac674d41eb485a3c2f0a0"
+  }
+ ]
+}
